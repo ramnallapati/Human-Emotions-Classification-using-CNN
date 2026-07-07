@@ -1,0 +1,44 @@
+body{
+
+    background:#f5f5f5;
+    font-family:Arial;
+}
+
+.container{
+
+    width:600px;
+    margin:auto;
+    margin-top:40px;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0px 0px 10px gray;
+}
+
+.preview{
+
+    margin-top:20px;
+    width:250px;
+    border-radius:10px;
+}
+
+button{
+
+    padding:12px 25px;
+    border:none;
+    background:#2196F3;
+    color:white;
+    cursor:pointer;
+    border-radius:6px;
+}
+
+button:hover{
+
+    background:#1565C0;
+}
+
+h2{
+
+    color:green;
+}

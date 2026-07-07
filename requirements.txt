@@ -1,0 +1,6 @@
+Flask
+tensorflow
+numpy
+Pillow
+Werkzeug
+gunicorn==23.0.0
